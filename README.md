@@ -1,5 +1,5 @@
 # Recherche_Textuelle
-Projet académique de lycée en première NSI<br>
+Projet académique de lycée en terminale NSI, en groupe de trois<br>
 Un pdf 'Planning' est disponible dans le release, il permet de totalment expliquer l'intéret et comment fonctionne le logiciel
 
 ## - Comment ouvrir les fichiers sources ?
